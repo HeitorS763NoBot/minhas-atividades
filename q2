@@ -1,0 +1,17 @@
+import java.util.Scanner; 
+public class Mainha { 
+ public static void main(String[] args)
+ { 
+    Scanner leitor = new Scanner(System.in); 
+     int l1,l2,T;
+     System.out.println("qual lado 1 do retangulo? ");
+     l1 = leitor.nextInt();
+     System.out.println("qual o lado 2 do retangulo? "); 
+     l2 = leitor.nextInt();
+     T = l1 * l2;
+     System.out.println("a area é " + T + " cm " );
+     
+     leitor.close(); 
+     
+ }
+} 
