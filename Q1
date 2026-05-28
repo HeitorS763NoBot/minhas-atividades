@@ -1,0 +1,22 @@
+import java.util.Scanner; 
+public class  Main 
+{
+ public static void main(String[] args) {
+    String nome; 
+    int a,b,c,d;
+        
+Scanner leitor = new Scanner(System.in);
+ System.out.println("qual é o seu nome? ");
+   nome = leitor.nextLine();
+    System.out.println("seu nome é " + nome + " qual é a sua nota em pt? ");
+   a = leitor.nextInt(); 
+   System.out.println("qual é a sua nota em matematica paizao? "); 
+   b = leitor.nextInt(); 
+   System.out.println("qual é a sua nota em boiologia? zé "); 
+   c = leitor.nextInt(); 
+   d = a+b+c;
+   System.out.println(" sua media arimitemica é: " + d/3);
+leitor.close();
+     
+ } 
+}
